@@ -1,0 +1,205 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Módulo predeterminado",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [],
+  "paths": {
+    "/api/mascotas/menores": {
+      "get": {
+        "summary": "GetMascotasEdad",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [
+          {
+            "name": "edad",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": "3",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "nombre": "Luna",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2023-05-10",
+                    "propietario": "Carlos Pérez"
+                  },
+                  {
+                    "id": 3,
+                    "nombre": "Rocky",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2024-01-20",
+                    "propietario": "Juan López"
+                  }
+                ]
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/3": {
+      "get": {
+        "summary": "GetMascotasId",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 3,
+                  "nombre": "Rocky",
+                  "especie": "Perro",
+                  "fechaNacimiento": "2024-01-20",
+                  "propietario": "Juan López"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/mascotas": {
+      "get": {
+        "summary": "GetMascotas",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": ""
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "nombre": "Luna",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2023-05-10",
+                    "propietario": "Carlos Pérez"
+                  },
+                  {
+                    "id": 2,
+                    "nombre": "Michi",
+                    "especie": "Gato",
+                    "fechaNacimiento": "2021-08-03",
+                    "propietario": "Ana Torres"
+                  },
+                  {
+                    "id": 3,
+                    "nombre": "Rocky",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2024-01-20",
+                    "propietario": "Juan López"
+                  }
+                ]
+              }
+            },
+            "headers": {}
+          }
+        },
+        "security": []
+      }
+    },
+    "/api": {
+      "post": {
+        "summary": "PostMascotas",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "nombre": "Toby",
+                "especie": "Perro",
+                "fechaNacimiento": "2023-09-15",
+                "propietario": "María Gómez"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 5,
+                  "nombre": "Toby",
+                  "especie": "Perro",
+                  "fechaNacimiento": "2023-09-15",
+                  "propietario": "María Gómez"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
